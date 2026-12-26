@@ -59,3 +59,18 @@ I'm passionate about exploring the intersection of <strong>AI and quantum comput
   <img src="https://img.shields.io/badge/Anaconda-9B79D5?style=flat-square&logo=anaconda&logoColor=white" alt="Anaconda"/>
   <img src="https://img.shields.io/badge/LaTeX-9B79D5?style=flat-square&logo=latex&logoColor=white" alt="LaTeX"/>
 </p>
+
+
+<h2>
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f310/512.gif" width="30" alt="🌐">
+  Let's Connect
+</h2>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/salha-daraan/">
+    <img src="https://img.shields.io/badge/LinkedIn-397DE0?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://x.com/SalhaDaraan">
+    <img src="https://img.shields.io/badge/X-171717?style=flat-square&logo=x&logoColor=white" alt="X"/>
+  </a>
+</p>
