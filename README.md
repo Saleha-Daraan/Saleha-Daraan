@@ -62,7 +62,7 @@ I'm passionate about exploring the intersection of <strong>AI and quantum comput
 
 
 <h2>
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f310/512.gif" width="30" alt="🌐">
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="30" alt="🤝">
   Let's Connect
 </h2>
 
