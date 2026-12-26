@@ -9,8 +9,5 @@
 
 <p>
   I'm an <strong>AI Engineer, Quantum Machine Learning Researcher, and Qiskit Advocate</strong> with a Master's degree in Artificial Intelligence.
-</p>
-
-<p>
-  I'm passionate about exploring the intersection of <strong>AI and quantum computing</strong>, bridging the gap between theoretical research and real-world applications.
+I'm passionate about exploring the intersection of <strong>AI and quantum computing</strong>, bridging the gap between theoretical research and real-world applications.
 </p>
