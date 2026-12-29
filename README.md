@@ -36,8 +36,6 @@ I'm passionate about exploring the intersection of <strong>AI and quantum comput
 
   <!-- LLMs & AI Agents -->
   <img src="https://img.shields.io/badge/Hugging%20Face-E8AB46?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/LangChain-E8AB46?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/LangGraph-E8AB46?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"/>
   <img src="https://img.shields.io/badge/CrewAI-E87972?style=flat-square&logo=crewai&logoColor=white" alt="CrewAI"/>
   <img src="https://img.shields.io/badge/AutoGen-E87972?style=flat-square" alt="AutoGen"/>
   <img src="https://img.shields.io/badge/Ollama-E87972?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
